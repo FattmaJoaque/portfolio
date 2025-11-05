@@ -1,108 +1,155 @@
 * {
-margin: 8px;
-padding:0px;
-box-sizing: border-box;
-
-}
-
-
-
-.logo{
-    height: 100px;
-    width: 100px;
-    border-radius: 50%;
-    display:flex;
-    
+    margin: 8px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: monospace;
 
 
 }
-
-
 
 nav {
-    display:flex;
+    display: flex;
     justify-content: space-between;
-    border-radius: 16px;
-    border-width: 1px;
-    border-style: solid;
-    background-color: beige;
-    
-    
+    margin-left: 50%;
+
 }
 
-.profilebox{
-    background-color: beige;
-    margin-top:  30px;
+.logo {
+    height: 150px;
+    width: auto;
+    border-radius: 50%;
+    display: inline;
+
+
+}
+
+
+
+
+.profilebox {
+
+    margin-top: 30px;
     margin-bottom: 50px;
     padding: 24px;
-    border-radius: 30px;
-    border-width: 1px;
-    border-style:solid;
-    display:inline-block;
-    justify-content: center;
-    
-    
-    
-    
-    
+
+
+
+
+
 }
 
 .profile {
     height: 300px;
     width: auto;
-    border-radius: 30px;
+
     display: flex;
     margin-left: 20%;
-    
-    
+
+
 }
 
-h1{
-    margin-left: 30%;
+h1 {
+    font-size: 1.4rem;
 }
 
+h2 {
+    font-size: 1.4rem;
+}
 
+.container-2 {
 
-.container-2{
-   
-    background-color: floralwhite;
-    border-radius: 30px;
     padding: 10px;
-    border-width: 1px;
-    border-style:solid;
-    
-    
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+
 }
 
-.box{ 
-    
+.box {
+
     padding: 10px;
     margin-top: 30px;
-    border-radius: 30px;
-    background-color: beige;
-    border-style: solid;
-   
-    
+    border-radius: 8px;
+
+    box-shadow: 2px 2px 5px grey;
+
+
 }
-.object-in-box{
+
+.object-in-box {
     height: 200px;
     width: auto;
-    border-radius: 30px;
-    display:flex;
+    border-radius: 8px;
+    display: flex;
+}
+
+h3 {
+    font-size: 1.4rem;
+}
+
+.container-3 {
+
+
+    margin-top: 20px;
+    margin-bottom: 50px;
+    padding: 24px;
+
+
+}
+
+.section-info {
+
+    margin-top: 10px;
+    margin-bottom: 20px;
+    padding: 24px;
+    border-radius: 8px;
+    border-width: 1px;
+    border-style: solid;
+    box-shadow: 2px 2px 5px grey;
+}
+
+aside {
+
+    margin-top: 30px;
+    margin-bottom: 50px;
+    padding: 24px;
+    border-radius: 8px;
+    border-width: 1px;
+    border-style: solid;
+    box-shadow: 2px 2px 5px grey;
+}
+
+h4 {
+    font-size: 1.4rem;
+}
+
+.container-4 {
+
+
+
+    margin-top: 30px;
+    margin-bottom: 50px;
+    padding: 16px;
+    border-radius: 16px;
+    border-width: 1px;
+    border-style: solid;
+    box-shadow: 2px 2px 5px grey;
 }
 
 
-.container-3{
+/* tablet */
 
-    background-color: aliceblue;
-
+@media (min-width: 768px) {
+    .wrapper {
+        display: flex;
+        flex: 70% 30%
+    }
 }
 
-
-
-
-
-@media (min-width: 680px)
-{
- 
+/* desktop*/
+@media (min-width: 1024px) {
+    .wrapper {
+        display: flex;
+        flex: 60% 40%
+    }
 }
