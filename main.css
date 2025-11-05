@@ -24,27 +24,12 @@ nav {
 }
 
 
-
-
-.profilebox {
-
-    margin-top: 30px;
-    margin-bottom: 50px;
-    padding: 24px;
-
-
-
-
-
-}
-
 .profile {
     height: 300px;
     width: auto;
 
     display: flex;
     margin-left: 20%;
-
 
 }
 
@@ -58,28 +43,16 @@ h2 {
 
 .container-2 {
 
-    padding: 10px;
+    padding: 5px;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-
-
 }
 
-.box {
 
-    padding: 10px;
-    margin-top: 30px;
-    border-radius: 8px;
-
-    box-shadow: 2px 2px 5px grey;
-
-
-}
 
 .object-in-box {
     height: 200px;
-    width: auto;
-    border-radius: 8px;
+    width: 200px;
     display: flex;
 }
 
@@ -93,7 +66,7 @@ h3 {
     margin-top: 20px;
     margin-bottom: 50px;
     padding: 24px;
-
+   
 
 }
 
@@ -102,21 +75,21 @@ h3 {
     margin-top: 10px;
     margin-bottom: 20px;
     padding: 24px;
-    border-radius: 8px;
+     border-style: solid;
     border-width: 1px;
-    border-style: solid;
-    box-shadow: 2px 2px 5px grey;
+    border-radius: 8px;
+   
 }
 
 aside {
 
-    margin-top: 30px;
+    margin-top: 10px;
     margin-bottom: 50px;
-    padding: 24px;
+    padding: 10px;
     border-radius: 8px;
     border-width: 1px;
     border-style: solid;
-    box-shadow: 2px 2px 5px grey;
+    box-shadow: 2px 2px 3px grey;
 }
 
 h4 {
@@ -144,6 +117,13 @@ h4 {
         display: flex;
         flex: 70% 30%
     }
+    .profile{
+        margin:0%;
+    }
+    .profilebox{
+      display:flex;
+      flex: 70% 30%
+    }
 }
 
 /* desktop*/
@@ -151,5 +131,9 @@ h4 {
     .wrapper {
         display: flex;
         flex: 60% 40%
+    }
+       .profilebox{
+        display: flex;
+        flex:60% 40%
     }
 }
