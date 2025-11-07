@@ -10,7 +10,7 @@
 nav {
     display: flex;
     justify-content: space-between;
-    margin-left: 50%;
+    margin-left: 20%;
 
 }
 
@@ -119,7 +119,7 @@ h4 {
         display: grid;
         grid-template-columns: repeat(2, 2fr);
     }
-    
+
 
     .profile {
         margin: 0%;
