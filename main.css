@@ -115,12 +115,6 @@ h4 {
 
 @media (min-width: 768px) {
 
-    .container-2 {
-        display: grid;
-        grid-template-columns: repeat(2, 2fr);
-    }
-
-
     .profile {
         margin: 0%;
     }
@@ -129,18 +123,34 @@ h4 {
         display: flex;
         flex: 70% 30%
     }
-}
-
-/* desktop*/
-@media (min-width: 1024px) {
 
     .container-2 {
         display: grid;
         grid-template-columns: repeat(2, 2fr);
     }
 
+    .wrapper {
+        display: flex;
+        flex: 60% 40%;
+    }
+}
+
+/* desktop*/
+@media (min-width: 1024px) {
+
+
     .profilebox {
         display: flex;
         flex: 60% 40%
+    }
+
+    .container-2 {
+        display: grid;
+        grid-template-columns: repeat(2, 2fr);
+    }
+
+    .wrapper {
+        display: flex;
+        flex: 60% 40%;
     }
 }
